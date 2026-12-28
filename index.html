@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alfredo Fiorentino · Computational Condensed Matter Physics</title>
+  <meta name="description" content="Alfredo Fiorentino, postdoctoral researcher in computational condensed matter physics at the Paul Scherrer Institute (PSI).">
+  <meta property="og:title" content="Alfredo Fiorentino · Computational Condensed Matter Physics">
+  <meta property="og:description" content="Postdoctoral researcher in computational condensed matter physics at the Paul Scherrer Institute.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/profile.jpg">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ Full-screen hero ============ -->
+<section class="hero-full" aria-label="Introduction">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header overlay">
+    <div class="container wide">
+      <a class="site-title" href="index.html">Alfredo Fiorentino</a>
+      <nav>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="files/cv.pdf">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-content">
+    <h1>Alfredo Fiorentino</h1>
+    <p>Quantum annealing and generative AI for materials discovery</p>
+    <p class="hero-sub">Postdoctoral Researcher · Paul Scherrer Institute</p>
+  </div>
+
+  <a class="scroll-down" href="#intro" aria-label="Scroll to content">
+    <span>Discover</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16.5 4.5 9l1.4-1.4L12 13.7l6.1-6.1L19.5 9z"/></svg>
+  </a>
+</section>
+
+<!-- ============ Three entry points ============ -->
+<main id="intro" class="container">
+
+  <!-- Featured paper: change or remove when there is newer work -->
+  <a class="featured" href="https://arxiv.org/abs/2612.35169">
+    <img src="img/genai-landscape.jpg" alt="A rugged energy landscape explored along four different paths">
+    <div>
+      <span class="featured-label">New preprint · December 2026</span>
+      <h2>Generative AI meets annealing</h2>
+      <p>Simulated annealing, quantum annealing and the generative models behind AI materials design
+      all turn disorder into structure. We cast them in one framework and find that much of the power of generative denoising
+      lies in its <em>learned landscape</em> rather than in how it explores it, which opens the way to hybrid methods.</p>
+      <span class="more">Read on arXiv →</span>
+    </div>
+  </a>
+
+  <section class="teasers">
+
+    <a class="teaser" href="about.html">
+      <img class="teaser-portrait" src="img/profile.jpg" alt="Portrait of Alfredo Fiorentino">
+      <h2>About me</h2>
+      <p>Physicist and postdoctoral researcher at PSI. My background, contacts, and CV.</p>
+      <span class="more">Read more →</span>
+    </a>
+
+    <a class="teaser" href="research.html">
+      <div class="teaser-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="13" r="2"/><circle cx="12" cy="13" r="2"/><circle cx="19" cy="13" r="2"/><circle cx="8" cy="19.5" r="2"/><circle cx="16" cy="19.5" r="2"/></svg>
+      </div>
+      <h2>My research</h2>
+      <p>Quantum annealing, generative AI and atomistic simulations to find stable materials faster.</p>
+      <span class="more">Explore →</span>
+    </a>
+
+    <a class="teaser" href="#interests">
+      <div class="teaser-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21h6v-1.5H9zm3-19a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z"/></svg>
+      </div>
+      <h2>My interests</h2>
+      <p>Global optimization, quantum annealing, machine learning and generative AI.</p>
+      <span class="more">See below ↓</span>
+    </a>
+
+  </section>
+
+  <!-- Filled in by js/research-of-the-day.js; hidden if JavaScript is off -->
+  <section id="research-of-the-day" class="rotd" hidden></section>
+
+  <section id="interests">
+    <h2>My interests</h2>
+    <div class="interest-grid">
+
+      <figure class="interest">
+        <img src="img/qa-lj38.jpg" alt="A 38-atom cluster going from a blurred, delocalized state to an ordered structure" loading="lazy">
+        <figcaption>
+          <h3>Global optimization</h3>
+          <p>The number of possible atomic arrangements grows exponentially with system size.
+          I develop algorithms that find the most stable one, the global minimum of the energy landscape.</p>
+          <span class="credit">Pictured: a 38-atom Lennard-Jones cluster converging to its global minimum.</span>
+        </figcaption>
+      </figure>
+
+      <figure class="interest">
+        <img src="img/qa-workflow.jpg" alt="Schematic of quantum annealing: a ring polymer delocalized over a double well localizes in the deepest minimum" loading="lazy">
+        <figcaption>
+          <h3>Quantum annealing</h3>
+          <p>Quantum fluctuations let a system tunnel through energy barriers instead of climbing over them.
+          I harness this idea with path-integral molecular dynamics to explore complex energy landscapes.</p>
+          <span class="credit">Pictured: workflow of path-integral quantum annealing.</span>
+        </figcaption>
+      </figure>
+
+      <figure class="interest">
+        <img src="img/genai-landscape.jpg" alt="A rugged energy landscape explored along four different paths" loading="lazy">
+        <figcaption>
+          <h3>Machine learning &amp; generative AI</h3>
+          <p>Machine-learning interatomic potentials make accurate simulations affordable, and generative diffusion models
+          build structures by progressively removing noise, much like annealing. I connect the two in one framework,
+          to combine the best landscape with the best way of exploring it.</p>
+          <span class="credit">Pictured: one energy landscape, four ways to explore it: thermal hops, quantum tunnelling, and generative denoising.</span>
+        </figcaption>
+      </figure>
+
+      <figure class="interest">
+        <img src="img/qa-lah10.jpg" alt="Hydrogen density in LaH10, from delocalized to localized" loading="lazy">
+        <figcaption>
+          <h3>Nuclear quantum effects</h3>
+          <p>Light atoms such as hydrogen behave quantum mechanically. Including these effects directly in the
+          structure search can change which structure is stable, as in high-pressure hydrides.</p>
+          <span class="credit">Pictured: hydrogen density in the superconducting hydride LaH<sub>10</sub>.</span>
+        </figcaption>
+      </figure>
+
+    </div>
+    <p class="fig-source">Figures from A. Fiorentino &amp; N. Marzari,
+      <a href="https://arxiv.org/abs/2606.03405"><em>Quantum annealing for materials</em></a>, npj Comput. Mater. (accepted, 2026), and A. Fiorentino <em>et al.</em>,
+      <a href="https://arxiv.org/abs/2612.35169"><em>A unifying approach to generative denoising and classical and quantum annealing</em></a>, arXiv:2612.35169 (2026).</p>
+  </section>
+
+  <section>
+    <h2>Latest news</h2>
+    <!-- Keep the 3 most recent items here; the full list lives in news.html -->
+    <ul class="news">
+      <li><time datetime="2026-12">Dec 2026</time><span>New preprint: <a href="https://arxiv.org/abs/2612.35169"><em>A unifying approach to generative denoising and classical and quantum annealing</em></a>.</span></li>
+      <li><time datetime="2026-12">Dec 2026</time><span><em>Quantum annealing for materials</em> accepted in npj Computational Materials.</span></li>
+      <li><time datetime="2026">2026</time><span><em>κALDo 2.0</em> published in Computer Physics Communications.</span></li>
+    </ul>
+    <p><a href="news.html">All news →</a></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© 2026 Alfredo Fiorentino</span>
+    <span>Background: a simulated heat wave travelling from a crystal into a glass. No cookies, no tracking.</span>
+  </div>
+</footer>
+
+<script src="js/hero.js"></script>
+<script src="js/research-of-the-day.js"></script>
+</body>
+</html>

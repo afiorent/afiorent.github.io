@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Alfredo Fiorentino</title>
+  <meta name="description" content="Research topics of Alfredo Fiorentino in computational condensed matter physics.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="site-title" href="index.html">Alfredo Fiorentino</a>
+    <nav>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="files/cv.pdf">CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <h1>Research</h1>
+  <p class="lead">
+    I develop quantum-inspired computational methods that speed up the search for new, stable materials,
+    building on advanced molecular dynamics and machine-learning techniques.
+  </p>
+
+  <!--
+    Each research topic is one <article class="card">.
+    To add a topic: copy a whole <article> block and edit it.
+    "card wide" = figure on top (for wide figures); plain "card" = small figure on the left.
+  -->
+
+  <h2>Generative AI and annealing</h2>
+
+  <article class="card wide">
+    <img src="img/genai-framework.jpg" alt="Left: a rugged landscape explored by four methods. Right: the unifying adiabatic framework">
+    <div>
+      <h3>One framework for annealing and generative denoising</h3>
+      <p>
+        Finding the best atomic configuration is a central problem in materials science, and many methods compete for it:
+        simulated annealing (thermal fluctuations), quantum annealing (quantum tunnelling), and score-based
+        <em>generative models</em>, the diffusion-model technology behind AI materials design, which turn noise into structure.
+        No method is universally best, and systematic comparisons are rare.
+      </p>
+      <p>
+        We showed that all of them share the same <em>adiabatic</em> structure: through the mapping between the Fokker–Planck
+        equation and an imaginary-time quantum evolution, each becomes a quantum-like Hamiltonian controlled by its own
+        parameter (temperature, ħ or noise level). This makes it possible to compare methods on equal footing and to design
+        better annealing schedules.
+      </p>
+      <p class="refs">
+        A. Fiorentino, T. Reents, F. Montorsi, E. Drigo, G. Pizzi, F. Grasselli, N. Marzari,
+        <a href="https://arxiv.org/abs/2612.35169"><em>A unifying approach to generative denoising and classical and quantum annealing</em>, arXiv:2612.35169 (2026)</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="card wide">
+    <img class="narrow" src="img/genai-silicon.jpg" alt="Crystal probability of silicon versus simulation steps, for generative denoising and simulated annealing">
+    <div>
+      <h3>What makes generative models work: the landscape</h3>
+      <p>
+        As a test case we recrystallized amorphous silicon, both by denoising with the MatterGen generative model and by
+        simulated annealing with a machine-learning interatomic potential. The two explore in a similar way, but the
+        <em>score</em> learned by the generative model is a data-driven landscape that can differ substantially from the
+        physical one, and a crucial part of the advantage of denoising comes from this landscape. This suggests hybrid strategies that combine the
+        most suitable landscape with the most effective exploration method.
+      </p>
+    </div>
+  </article>
+
+  <h2>Quantum annealing for materials</h2>
+
+  <article class="card wide">
+    <img src="img/qa-workflow.jpg" alt="Schematic of the path-integral quantum annealing workflow">
+    <div>
+      <h3>Quantum annealing for materials</h3>
+      <p>
+        Finding the most stable arrangement of atoms (the global minimum of the potential-energy surface)
+        is hard: the number of metastable configurations explodes with system size. Classical simulated
+        annealing uses <em>thermal</em> fluctuations to escape local minima. Quantum annealing uses
+        <em>quantum</em> fluctuations, which let the system tunnel through barriers.
+      </p>
+      <p>
+        We introduced an implementation of quantum annealing based on path-integral molecular dynamics.
+        Each atom is represented by a ring polymer that is delocalized at first and then localizes
+        progressively. The method keeps the simplicity of molecular dynamics, works with empirical force fields and
+        machine-learning potentials, and on clusters and bulk silicon finds the global minimum
+        substantially faster than simulated annealing.
+      </p>
+      <p class="refs">
+        A. Fiorentino &amp; N. Marzari, <a href="https://arxiv.org/abs/2606.03405"><em>Quantum annealing for materials</em></a>, npj Computational Materials (accepted, 2026), arXiv:2606.03405
+      </p>
+    </div>
+  </article>
+
+  <article class="card wide">
+    <img src="img/qa-silicon.jpg" alt="Silicon structure evolving from disorder to a perfect crystal during quantum annealing">
+    <div>
+      <h3>From disorder to crystal</h3>
+      <p>
+        Starting from a random configuration of 54 silicon atoms, replica-pinned quantum annealing
+        recovers the diamond crystal structure in hundreds of picoseconds of simulation, while classical simulated annealing needs
+        thousands.
+      </p>
+    </div>
+  </article>
+
+  <article class="card wide">
+    <img src="img/qa-lah10.jpg" alt="Hydrogen density isosurfaces in LaH10 at the start and end of quantum annealing">
+    <div>
+      <h3>Quantum-informed structure search</h3>
+      <p>
+        In light-element materials such as high-pressure hydrides, nuclear quantum effects can change which crystal
+        structure is stable. Because our approach includes these effects directly, it can find structures
+        that are stable once quantum effects are taken into account, as shown here for the superconducting
+        hydride LaH<sub>10</sub>.
+      </p>
+    </div>
+  </article>
+
+  <h2>Earlier work</h2>
+
+  <article class="card text-only">
+    <div>
+      <h3>Heat transport in crystals and glasses</h3>
+      <p>
+        During my PhD at SISSA I worked on a unified theory of lattice thermal conductivity for both
+        crystals and glasses, and on efficient algorithms for disordered systems: finite-size scaling,
+        the role of anharmonicity in glasses, and disorder in alloys and amorphous materials.
+      </p>
+      <p class="refs">Selected: npj Comput. Mater. (2023), Phys. Rev. B (2023, 2024, 2025), Phys. Rev. X (2025).
+        <a href="publications.html">All publications →</a></p>
+    </div>
+  </article>
+
+  <article class="card text-only">
+    <div>
+      <h3>Scientific software</h3>
+      <p>
+        I contribute to <a href="https://nanotheorygroup.github.io/kaldo/">κALDo</a>, an open-source code for
+        thermal transport from first principles and machine-learning potentials, which scales to large systems.
+      </p>
+      <p class="refs">κALDo 2.0, Computer Physics Communications (2026)</p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© 2026 Alfredo Fiorentino</span>
+    <span>No cookies, no tracking.</span>
+  </div>
+</footer>
+
+</body>
+</html>
