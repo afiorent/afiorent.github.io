@@ -4,13 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alfredo Fiorentino · Computational Condensed Matter Physics</title>
-  <meta name="description" content="Alfredo Fiorentino, postdoctoral researcher in computational condensed matter physics at the Paul Scherrer Institute (PSI).">
+  <meta name="description" content="Alfredo Fiorentino, postdoctoral researcher at the Paul Scherrer Institute (PSI): quantum annealing, generative AI and machine learning for materials discovery, and thermal transport in crystals and glasses.">
   <meta property="og:title" content="Alfredo Fiorentino · Computational Condensed Matter Physics">
-  <meta property="og:description" content="Postdoctoral researcher in computational condensed matter physics at the Paul Scherrer Institute.">
+  <meta property="og:description" content="From thermal transport to quantum-inspired algorithms and machine learning for materials discovery. Postdoctoral researcher at the Paul Scherrer Institute.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="img/profile.jpg">
+  <meta property="og:image" content="https://alfredofiorentino.com/img/genai-landscape.jpg">
+  <meta property="og:url" content="https://alfredofiorentino.com/">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alfredo Fiorentino",
+    "url": "https://alfredofiorentino.com/",
+    "image": "https://alfredofiorentino.com/img/profile.jpg",
+    "jobTitle": "Postdoctoral Researcher",
+    "affiliation": { "@type": "Organization", "name": "Paul Scherrer Institute (PSI)", "url": "https://www.psi.ch" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "SISSA, International School for Advanced Studies" },
+    "knowsAbout": ["Quantum annealing", "Generative AI for materials", "Machine-learning interatomic potentials", "Molecular dynamics", "Thermal transport", "Condensed matter physics"],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=AjLHTHsAAAAJ",
+      "https://github.com/afiorent"
+    ]
+  }
+  </script>
+  <link rel="canonical" href="https://alfredofiorentino.com/">
 </head>
 <body>
 
@@ -23,6 +43,7 @@
       <a class="site-title" href="index.html">Alfredo Fiorentino</a>
       <nav>
         <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="research.html">Research</a></li>
           <li><a href="publications.html">Publications</a></li>
@@ -98,21 +119,23 @@
     <div class="interest-grid">
 
       <figure class="interest">
-        <img src="img/qa-lj38.jpg" alt="A 38-atom cluster going from a blurred, delocalized state to an ordered structure" loading="lazy">
+        <img src="img/thermal-workflow.jpg" alt="Workflow from a glass sample to force constants, dynamical structure factor and propagon linewidths" loading="lazy">
         <figcaption>
-          <h3>Global optimization</h3>
-          <p>The number of possible atomic arrangements grows exponentially with system size.
-          I develop algorithms that find the most stable one, the global minimum of the energy landscape.</p>
-          <span class="credit">Pictured: a 38-atom Lennard-Jones cluster converging to its global minimum.</span>
+          <h3>Thermal transport from first principles</h3>
+          <p>How heat flows through crystals, glasses and alloys decides how well a material insulates, cools a chip
+          or converts heat into electricity. I develop theory and efficient methods to compute thermal conductivity from
+          first principles and machine-learning potentials, including the vibrations that carry heat in disordered solids.</p>
+          <span class="credit">Pictured: from an atomistic glass sample to the vibrations that carry heat, the workflow to compute the thermal conductivity of glasses.</span>
         </figcaption>
       </figure>
 
       <figure class="interest">
         <img src="img/qa-workflow.jpg" alt="Schematic of quantum annealing: a ring polymer delocalized over a double well localizes in the deepest minimum" loading="lazy">
         <figcaption>
-          <h3>Quantum annealing</h3>
-          <p>Quantum fluctuations let a system tunnel through energy barriers instead of climbing over them.
-          I harness this idea with path-integral molecular dynamics to explore complex energy landscapes.</p>
+          <h3>Quantum annealing &amp; global optimization</h3>
+          <p>The number of possible atomic arrangements grows exponentially with system size. To find the most stable one,
+          I let quantum fluctuations tunnel through energy barriers instead of climbing over them, using path-integral
+          molecular dynamics.</p>
           <span class="credit">Pictured: workflow of path-integral quantum annealing.</span>
         </figcaption>
       </figure>
@@ -139,8 +162,10 @@
       </figure>
 
     </div>
-    <p class="fig-source">Figures from A. Fiorentino &amp; N. Marzari,
-      <a href="https://arxiv.org/abs/2606.03405"><em>Quantum annealing for materials</em></a>, npj Comput. Mater. (accepted, 2026), and A. Fiorentino <em>et al.</em>,
+    <p class="fig-source">Figures from A. Fiorentino, P. Pegolo &amp; S. Baroni,
+      <a href="https://doi.org/10.1038/s41524-023-01116-2"><em>Hydrodynamic finite-size scaling of the thermal conductivity in glasses</em></a>, npj Comput. Mater. 9, 157 (2023);
+      A. Fiorentino &amp; N. Marzari,
+      <a href="https://arxiv.org/abs/2606.03405"><em>Quantum annealing for materials</em></a>, npj Comput. Mater. (accepted, 2026); and A. Fiorentino <em>et al.</em>,
       <a href="https://arxiv.org/abs/2612.35169"><em>A unifying approach to generative denoising and classical and quantum annealing</em></a>, arXiv:2612.35169 (2026).</p>
   </section>
 
